@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "6.Control de asistencia con métricas", "6.Control de asistencia con métricas\6.Control de asistencia con métricas.csproj", "{156C1592-829C-4219-A90E-7F6CC2C4D108}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{156C1592-829C-4219-A90E-7F6CC2C4D108}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{156C1592-829C-4219-A90E-7F6CC2C4D108}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{156C1592-829C-4219-A90E-7F6CC2C4D108}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{156C1592-829C-4219-A90E-7F6CC2C4D108}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2ECDAC68-0412-41A8-AEC9-FB2838994DE4}
+	EndGlobalSection
+EndGlobal

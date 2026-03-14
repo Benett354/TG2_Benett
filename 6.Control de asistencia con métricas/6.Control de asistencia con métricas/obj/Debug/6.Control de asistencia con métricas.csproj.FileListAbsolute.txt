@@ -1,0 +1,11 @@
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\bin\Debug\6.Control de asistencia con métricas.exe.config
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\bin\Debug\6.Control de asistencia con métricas.exe
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\bin\Debug\6.Control de asistencia con métricas.pdb
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\obj\Debug\6.Control de asistencia con métricas.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\obj\Debug\_6.Control_de_asistencia_con_métricas.Form1.resources
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\obj\Debug\_6.Control_de_asistencia_con_métricas.Properties.Resources.resources
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\obj\Debug\6.Control de asistencia con métricas.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\obj\Debug\6.Control de asistencia con métricas.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\obj\Debug\6.Control de asistencia con métricas.exe
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\obj\Debug\6.Control de asistencia con métricas.pdb
+C:\Users\Asuss\Desktop\Progra III\6.Control de asistencia con métricas\6.Control de asistencia con métricas\obj\Debug\6.Control de asistencia con métricas.exe.config

@@ -1,0 +1,11 @@
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\bin\Debug\Lab02_Ej5_Minimarkett.exe.config
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\bin\Debug\Lab02_Ej5_Minimarkett.exe
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\bin\Debug\Lab02_Ej5_Minimarkett.pdb
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\obj\Debug\Lab02_Ej5_Minimarkett.csproj.AssemblyReference.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\obj\Debug\Lab02_Ej5_Minimarkett.Properties.Resources.resources
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\obj\Debug\Lab02_Ej5_Minimarkett.csproj.GenerateResource.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\obj\Debug\Lab02_Ej5_Minimarkett.csproj.CoreCompileInputs.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\obj\Debug\Lab02_Ej5_Minimarkett.exe
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\obj\Debug\Lab02_Ej5_Minimarkett.pdb
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\obj\Debug\Lab02_Ej5_Minimarkett.exe.config
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett\obj\Debug\Lab02_Ej5_Minimarket.FrmMinimarkett.resources

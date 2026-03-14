@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E20FCD-A485-43A0-B509-85CD84732A43}|3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios.csproj|c:\\users\\asuss\\desktop\\tg2_benett\\3. nomina y estad\u00EDsticas de salarios\\3. nomina y estad\u00EDsticas de salarios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C3E20FCD-A485-43A0-B509-85CD84732A43}|3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios.csproj|solutionrelative:3. nomina y estad\u00EDsticas de salarios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E20FCD-A485-43A0-B509-85CD84732A43}|3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios.csproj|C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\3. nomina y estad\u00EDsticas de salarios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E20FCD-A485-43A0-B509-85CD84732A43}|3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios.csproj|solutionrelative:3. nomina y estad\u00EDsticas de salarios\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C3E20FCD-A485-43A0-B509-85CD84732A43}|3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios.csproj|C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\3. nomina y estad\u00EDsticas de salarios\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3E20FCD-A485-43A0-B509-85CD84732A43}|3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios.csproj|solutionrelative:3. nomina y estad\u00EDsticas de salarios\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Empleado.cs",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios\\Empleado.cs",
+              "RelativeDocumentMoniker": "3. Nomina y estad\u00EDsticas de salarios\\Empleado.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios\\Empleado.cs",
+              "RelativeToolTip": "3. Nomina y estad\u00EDsticas de salarios\\Empleado.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T22:35:32.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios\\Form1.cs",
+              "RelativeDocumentMoniker": "3. Nomina y estad\u00EDsticas de salarios\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios\\Form1.cs",
+              "RelativeToolTip": "3. Nomina y estad\u00EDsticas de salarios\\Form1.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAUwNgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T22:27:23.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios\\Form1.cs",
+              "RelativeDocumentMoniker": "3. Nomina y estad\u00EDsticas de salarios\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asuss\\Desktop\\TG2_Benett\\3. Nomina y estad\u00EDsticas de salarios\\3. Nomina y estad\u00EDsticas de salarios\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "3. Nomina y estad\u00EDsticas de salarios\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T21:45:13.473Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

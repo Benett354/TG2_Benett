@@ -1,0 +1,28 @@
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\bin\Debug\INTEGRADOR.exe.config
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\bin\Debug\INTEGRADOR.exe
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\bin\Debug\INTEGRADOR.pdb
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.csproj.AssemblyReference.cache
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.Properties.Resources.resources
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.csproj.GenerateResource.cache
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.csproj.CoreCompileInputs.cache
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.exe
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.pdb
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.AgregarJugador.resources
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.MenúPrincipal.resources
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.FormEquipos.resources
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.FormPartido.resources
+C:\Users\juare\OneDrive\Documentos\TITO BRO\INTEGRADOR\obj\Debug\INTEGRADOR.FormEstadisticas.resources
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\bin\Debug\INTEGRADOR.exe.config
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\bin\Debug\INTEGRADOR.exe
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\bin\Debug\INTEGRADOR.pdb
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.csproj.AssemblyReference.cache
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.AgregarJugador.resources
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.FormEquipos.resources
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.FormEstadisticas.resources
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.FormPartido.resources
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.MenúPrincipal.resources
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.Properties.Resources.resources
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.csproj.GenerateResource.cache
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.csproj.CoreCompileInputs.cache
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.exe
+C:\Users\TITO\Desktop\Ejercicio8\INTEGRADOR\obj\Debug\INTEGRADOR.pdb

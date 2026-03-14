@@ -1,0 +1,14 @@
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.csproj.AssemblyReference.cache
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.AgregarJugador.resources
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.FormEquipos.resources
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.FormEstadisticas.resources
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.FormPartido.resources
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.MenúPrincipal.resources
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.csproj.GenerateResource.cache
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.csproj.CoreCompileInputs.cache
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\bin\Debug\Ejercicio8.exe.config
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\bin\Debug\Ejercicio8.exe
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\bin\Debug\Ejercicio8.pdb
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.Properties.Resources.resources
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.exe
+C:\Users\TITO\Desktop\Ejercicio8\Ejercicio8\obj\Debug\Ejercicio8.pdb

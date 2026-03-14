@@ -1,0 +1,22 @@
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\bin\Debug\_3.Nomina_y_estadísticas_de_salarios.exe.config
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\bin\Debug\_3.Nomina_y_estadísticas_de_salarios.exe
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\bin\Debug\_3.Nomina_y_estadísticas_de_salarios.pdb
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\3. Nomina y estadísticas de salarios.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.Form1.resources
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.Properties.Resources.resources
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\3. Nomina y estadísticas de salarios.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\3. Nomina y estadísticas de salarios.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.exe
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.pdb
+C:\Users\Asuss\Desktop\Progra III\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.exe.config
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\bin\Debug\_3.Nomina_y_estadísticas_de_salarios.exe.config
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\bin\Debug\_3.Nomina_y_estadísticas_de_salarios.exe
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\bin\Debug\_3.Nomina_y_estadísticas_de_salarios.pdb
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\3. Nomina y estadísticas de salarios.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.exe.config
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.Form1.resources
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.Properties.Resources.resources
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\3. Nomina y estadísticas de salarios.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\3. Nomina y estadísticas de salarios.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.exe
+C:\Users\Asuss\Desktop\TG2_Benett\3. Nomina y estadísticas de salarios\3. Nomina y estadísticas de salarios\obj\Debug\_3.Nomina_y_estadísticas_de_salarios.pdb

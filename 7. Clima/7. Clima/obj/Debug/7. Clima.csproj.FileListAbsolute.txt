@@ -1,0 +1,11 @@
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\bin\Debug\_7.Clima.exe.config
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\bin\Debug\_7.Clima.exe
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\bin\Debug\_7.Clima.pdb
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\obj\Debug\7. Clima.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\obj\Debug\_7.Clima.Form1.resources
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\obj\Debug\_7.Clima.Properties.Resources.resources
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\obj\Debug\7. Clima.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\obj\Debug\7. Clima.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\obj\Debug\_7.Clima.exe
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\obj\Debug\_7.Clima.pdb
+C:\Users\Asuss\Desktop\Progra III\7. Clima\7. Clima\obj\Debug\_7.Clima.exe.config

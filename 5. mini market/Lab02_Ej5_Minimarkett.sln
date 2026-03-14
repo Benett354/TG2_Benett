@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab02_Ej5_Minimarkett", "Lab02_Ej5_Minimarkett\Lab02_Ej5_Minimarkett.csproj", "{45133D87-D775-47C4-8BB9-2401834017CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{45133D87-D775-47C4-8BB9-2401834017CC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{45133D87-D775-47C4-8BB9-2401834017CC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{45133D87-D775-47C4-8BB9-2401834017CC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{45133D87-D775-47C4-8BB9-2401834017CC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {98E03488-5233-454E-A860-460B4AF17675}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|c:\\users\\tito\\desktop\\ejercicio1\\ejercicio1\\ejercicio1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\ejercicio1\\estudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\estudiantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\ejercicio1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\ejercicio1\\notas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\notas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\ejercicio1\\cursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB27F20C-D144-4DB7-86F6-14BC21C19BC9}|Ejercicio1\\Ejercicio1.csproj|solutionrelative:ejercicio1\\cursos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cursos.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Cursos.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Cursos.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Cursos.cs",
+              "RelativeToolTip": "Ejercicio1\\Cursos.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:09:55.756Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Notas.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Notas.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Notas.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Notas.cs",
+              "RelativeToolTip": "Ejercicio1\\Notas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:19:24.612Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Form1.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Form1.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Form1.cs",
+              "RelativeToolTip": "Ejercicio1\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T05:22:30.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Estudiantes.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Estudiantes.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Estudiantes.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Estudiantes.cs",
+              "RelativeToolTip": "Ejercicio1\\Estudiantes.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T03:56:00.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Form1.cs",
+              "RelativeDocumentMoniker": "Ejercicio1\\Form1.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio1\\Ejercicio1\\Ejercicio1\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Ejercicio1\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T01:32:50.87Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

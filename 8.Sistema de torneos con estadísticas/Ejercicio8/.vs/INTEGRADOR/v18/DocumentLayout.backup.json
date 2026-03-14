@@ -1,0 +1,253 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\agregarjugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:agregarjugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\agregarjugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:agregarjugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\formequipos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:formequipos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\formequipos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:formequipos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\formestadisticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:formestadisticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|c:\\users\\tito\\desktop\\ejercicio8\\integrador\\formpartido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:formpartido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\formestadisticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:formestadisticas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\formpartido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:formpartido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\men\u00FAprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:men\u00FAprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\men\u00FAprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:men\u00FAprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:jugador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\partido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:partido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F7005D1-B72C-46E2-918E-1983D7770641}|INTEGRADOR.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormEstadisticas.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormEstadisticas.cs",
+              "RelativeDocumentMoniker": "FormEstadisticas.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormEstadisticas.cs",
+              "RelativeToolTip": "FormEstadisticas.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowFUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormEquipos.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormEquipos.cs",
+              "RelativeDocumentMoniker": "FormEquipos.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormEquipos.cs",
+              "RelativeToolTip": "FormEquipos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgregarJugador.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\AgregarJugador.cs",
+              "RelativeDocumentMoniker": "AgregarJugador.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\AgregarJugador.cs",
+              "RelativeToolTip": "AgregarJugador.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAgwG8AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:55.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormEquipos.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormEquipos.cs",
+              "RelativeDocumentMoniker": "FormEquipos.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormEquipos.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormEquipos.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.335Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AgregarJugador.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\AgregarJugador.cs",
+              "RelativeDocumentMoniker": "AgregarJugador.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\AgregarJugador.cs [Dise\u00F1o]",
+              "RelativeToolTip": "AgregarJugador.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.351Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormPartido.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormPartido.cs",
+              "RelativeDocumentMoniker": "FormPartido.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormPartido.cs",
+              "RelativeToolTip": "FormPartido.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwAsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormEstadisticas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormEstadisticas.cs",
+              "RelativeDocumentMoniker": "FormEstadisticas.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormEstadisticas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormEstadisticas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.335Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormPartido.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormPartido.cs",
+              "RelativeDocumentMoniker": "FormPartido.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\FormPartido.cs [Dise\u00F1o]",
+              "RelativeToolTip": "FormPartido.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.335Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Men\u00FAPrincipal.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Men\u00FAPrincipal.cs",
+              "RelativeDocumentMoniker": "Men\u00FAPrincipal.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Men\u00FAPrincipal.cs",
+              "RelativeToolTip": "Men\u00FAPrincipal.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Men\u00FAPrincipal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Men\u00FAPrincipal.cs",
+              "RelativeDocumentMoniker": "Men\u00FAPrincipal.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Men\u00FAPrincipal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Men\u00FAPrincipal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.335Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Equipo.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Equipo.cs",
+              "RelativeDocumentMoniker": "Equipo.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Equipo.cs",
+              "RelativeToolTip": "Equipo.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:13:04.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Jugador.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Jugador.cs",
+              "RelativeDocumentMoniker": "Jugador.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Jugador.cs",
+              "RelativeToolTip": "Jugador.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBUAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Partido.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Partido.cs",
+              "RelativeDocumentMoniker": "Partido.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Partido.cs",
+              "RelativeToolTip": "Partido.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:01:56.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\TITO\\Desktop\\Ejercicio8\\INTEGRADOR\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAACJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T02:04:35.17Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\bin\Debug\Lab02_Ej4_Biblioteca.exe.config
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\bin\Debug\Lab02_Ej4_Biblioteca.exe
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\bin\Debug\Lab02_Ej4_Biblioteca.pdb
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\obj\Debug\Lab02_Ej4_Biblioteca.csproj.AssemblyReference.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\obj\Debug\Lab02_Ej4_Biblioteca.FrmBiblioteca.resources
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\obj\Debug\Lab02_Ej4_Biblioteca.Properties.Resources.resources
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\obj\Debug\Lab02_Ej4_Biblioteca.csproj.GenerateResource.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\obj\Debug\Lab02_Ej4_Biblioteca.csproj.CoreCompileInputs.cache
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\obj\Debug\Lab02_Ej4_Biblioteca.exe
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\obj\Debug\Lab02_Ej4_Biblioteca.pdb
+C:\Users\ANGEL NAVA\Music\VISUAL PROYECTOS\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\Lab02_Ej4_Biblioteca\obj\Debug\Lab02_Ej4_Biblioteca.exe.config

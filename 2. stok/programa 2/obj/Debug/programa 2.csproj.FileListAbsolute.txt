@@ -1,0 +1,22 @@
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\obj\Debug\programa 2.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\obj\Debug\programa_2.Form1.resources
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\obj\Debug\programa_2.Properties.Resources.resources
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\obj\Debug\programa 2.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\obj\Debug\programa 2.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\bin\Debug\programa 2.exe.config
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\bin\Debug\programa 2.exe
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\bin\Debug\programa 2.pdb
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\obj\Debug\programa 2.exe
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\obj\Debug\programa 2.pdb
+C:\Users\Asuss\Desktop\Progra III\programa 2\programa 2\obj\Debug\programa 2.exe.config
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\bin\Debug\programa 2.exe.config
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\bin\Debug\programa 2.exe
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\bin\Debug\programa 2.pdb
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\obj\Debug\programa 2.csproj.AssemblyReference.cache
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\obj\Debug\programa 2.exe.config
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\obj\Debug\programa_2.Form1.resources
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\obj\Debug\programa_2.Properties.Resources.resources
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\obj\Debug\programa 2.csproj.GenerateResource.cache
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\obj\Debug\programa 2.csproj.CoreCompileInputs.cache
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\obj\Debug\programa 2.exe
+C:\Users\Asuss\Desktop\TG2_Benett\2. stok\programa 2\obj\Debug\programa 2.pdb
